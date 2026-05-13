@@ -19,7 +19,7 @@
     "gray-matter": "^4.0.3",
     "lucide-react": "^0.511.0",
     "motion": "^12.12.2",
-    "next": "15.1.8",
+    "next": "15.1.11",
     "next-mdx-remote": "^5.0.0",
     "radix-ui": "^1.4.3",
     "react": "^19.0.0",
